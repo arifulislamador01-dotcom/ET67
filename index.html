@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Faridpur Polytechnic Institute Educational Portal - A comprehensive platform for Electrical Technology students and teachers">
+    <meta name="keywords" content="FPPI, Polytechnic, Education, Portal, Electrical Technology">
+    <meta name="author" content="Md. Ariful Islam">
+    <meta name="theme-color" content="#3b82f6">
+    
+    <!-- Open Graph -->
+    <meta property="og:title" content="FPPI Educational Portal">
+    <meta property="og:description" content="Comprehensive educational platform for Faridpur Polytechnic Institute">
+    <meta property="og:type" content="website">
+    
+    <title>Faridpur Polytechnic Institute - Educational Portal</title>
+    
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        html, body, #root {
+            width: 100%;
+            height: 100%;
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+                'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+                sans-serif;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+            background: #f3f4f6;
+        }
+
+        /* Loading animation */
+        .loading-container {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            height: 100vh;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        .loader {
+            text-align: center;
+            color: white;
+        }
+
+        .spinner {
+            border: 4px solid rgba(255, 255, 255, 0.3);
+            border-top: 4px solid white;
+            border-radius: 50%;
+            width: 40px;
+            height: 40px;
+            animation: spin 1s linear infinite;
+            margin: 0 auto 20px;
+        }
+
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+
+        .loader-text {
+            font-size: 18px;
+            font-weight: 600;
+        }
+    </style>
+</head>
+<body>
+    <div id="root">
+        <div class="loading-container">
+            <div class="loader">
+                <div class="spinner"></div>
+                <p class="loader-text">Loading FPPI Portal...</p>
+            </div>
+        </div>
+    </div>
+
+    <noscript>
+        <div style="padding: 20px; text-align: center; font-size: 18px; color: #d32f2f;">
+            You need to enable JavaScript to run this app.
+        </div>
+    </noscript>
+
+    <script type="module" src="/src/index.jsx"></script>
+</body>
+</html>
